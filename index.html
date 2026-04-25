@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>California Flooring Decision System</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <section class="project-summary-card">
+          <h2>Active Project</h2>
+          <div id="projectSnapshot"></div>
+        </section>
+      </aside>
+
+      <main class="main-stage">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Prototype demo</p>
+            <h2 id="viewTitle">Dashboard</h2>
+          </div>
+          <div class="topbar-actions" id="topbarActions"></div>
+        </header>
+
+        <section class="hero-strip hidden" id="heroStrip">
+          <div class="hero-metrics" id="heroMetrics"></div>
+        </section>
+
+        <nav class="section-tabs hidden" id="sectionTabs"></nav>
+
+        <section id="screen-dashboard" class="screen"></section>
+        <section id="screen-intake" class="screen hidden"></section>
+        <section id="screen-comparison" class="screen hidden"></section>
+        <section id="screen-detail" class="screen hidden"></section>
+        <section id="screen-approval" class="screen hidden"></section>
+        <section id="screen-substitution" class="screen hidden"></section>
+        <section id="screen-export" class="screen hidden"></section>
+      </main>
+    </div>
+
+    <template id="prioritySliderTemplate">
+      <label class="priority-control">
+        <span class="priority-label"></span>
+        <input type="range" min="1" max="5" step="1" />
+        <span class="priority-value"></span>
+      </label>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
